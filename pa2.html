@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>College Class Timetable</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="timetable-stage">
+    <section class="timetable-card" aria-labelledby="page-title">
+      <h1 id="page-title">College Class Timetable</h1>
+      <p class="department">Department of Computer Science and Engineering</p>
+
+      <div class="table-scroll">
+        <table class="timetable">
+          <colgroup>
+            <col class="day-col">
+            <col class="lecture-col" span="4">
+            <col class="lunch-col">
+            <col class="lecture-col" span="4">
+          </colgroup>
+          <thead>
+            <tr>
+              <th rowspan="2" scope="col">Day</th>
+              <th colspan="4" scope="colgroup">Morning Lectures</th>
+              <th rowspan="2" scope="col">Lunch Break<br>12:00 - 12:45</th>
+              <th colspan="4" scope="colgroup">Afternoon Lectures</th>
+            </tr>
+            <tr>
+              <th scope="col">Lecture 1<br>9:00 - 9:45</th>
+              <th scope="col">Lecture 2<br>9:45 - 10:30</th>
+              <th scope="col">Lecture 3<br>10:30 - 11:15</th>
+              <th scope="col">Lecture 4<br>11:15 - 12:00</th>
+              <th scope="col">Lecture 5<br>12:45 - 1:30</th>
+              <th scope="col">Lecture 6<br>1:30 - 2:15</th>
+              <th scope="col">Lecture 7<br>2:15 - 3:00</th>
+              <th scope="col">Lecture 8<br>3:00 - 3:45</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Monday</th>
+              <td class="theory">Web Technology</td>
+              <td class="practical" colspan="2">DBMS Practical Lab</td>
+              <td class="theory">Project Work</td>
+              <td class="lunch-cell">Break</td>
+              <td class="theory">Web Design</td>
+              <td class="theory">Mentoring</td>
+              <td class="practical" colspan="2">Practical Lab</td>
+            </tr>
+            <tr>
+              <th scope="row">Tuesday</th>
+              <td class="theory">Artificial Intelligence</td>
+              <td class="theory">Data Structures</td>
+              <td class="theory">Artificial Intelligence</td>
+              <td class="theory">C++ Programming</td>
+              <td class="lunch-cell">Break</td>
+              <td class="theory">Computer Networks</td>
+              <td class="theory">Web Technology</td>
+              <td class="theory">Project Work</td>
+              <td class="theory">Mentoring</td>
+            </tr>
+            <tr>
+              <th scope="row">Wednesday</th>
+              <td class="theory">C++ Programming</td>
+              <td class="theory">Operating Systems</td>
+              <td class="theory">DBMS</td>
+              <td class="theory">Web Technology</td>
+              <td class="lunch-cell">Break</td>
+              <td class="theory">Software Engineering</td>
+              <td class="practical">Tutorial</td>
+              <td class="theory">Machine Learning</td>
+              <td class="theory">DBMS</td>
+            </tr>
+            <tr>
+              <th scope="row">Thursday</th>
+              <td class="theory">Web Design</td>
+              <td class="theory">Software Engineering</td>
+              <td class="theory">Machine Learning</td>
+              <td class="theory">Operating Systems</td>
+              <td class="lunch-cell">Break</td>
+              <td class="theory">C++ Programming</td>
+              <td class="theory">Data Structures</td>
+              <td class="theory">Computer Networks</td>
+              <td class="theory">Project Work</td>
+            </tr>
+            <tr>
+              <th scope="row">Friday</th>
+              <td class="theory">Machine Learning</td>
+              <td class="theory">Computer Networks</td>
+              <td class="theory">Data Structures</td>
+              <td class="theory">DBMS</td>
+              <td class="lunch-cell">Break</td>
+              <td class="theory">Operating Systems</td>
+              <td class="theory">Artificial Intelligence</td>
+              <td class="practical" colspan="2">Practical Lab</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="student-info">
+        <span><strong>Name:</strong> Pratyush Ojha</span>
+        <span><strong>Admission Number:</strong> 2026B01010182</span>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
