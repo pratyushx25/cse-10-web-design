@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Navigation Menu | Harbor</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="#home">HARBOR<span> / journal</span></a>
+
+    <nav aria-label="Main navigation">
+      <ul class="nav-list">
+        <li><a class="active" href="#home">Home</a></li>
+        <li><a href="#stories">Stories</a></li>
+        <li><a href="#places">Places</a></li>
+        <li><a href="#about">About</a></li>
+      </ul>
+    </nav>
+
+    <a class="subscribe" href="#subscribe">Subscribe</a>
+  </header>
+
+  <main class="content">
+    <p class="kicker">A FIELD NOTE FOR CURIOUS MINDS</p>
+    <h1>Find your next<br>good story.</h1>
+    <p class="lead">
+      Notes on slow travel, creative work, and the places that stay with us.
+    </p>
+    <a class="read-link" href="#stories">
+      Explore the journal <span aria-hidden="true">→</span>
+    </a>
+  </main>
+
+  <section class="concepts" aria-label="CSS display examples">
+    <p><strong>Block:</strong> header and main sections span the available width.</p>
+    <p><strong>Inline:</strong> the logo descriptor and arrow sit with surrounding text.</p>
+    <p><strong>Inline-block:</strong> navigation links keep padding while lining up horizontally.</p>
+    <p><strong>Float and clear:</strong> the subscribe link floats right; the main content clears the header.</p>
+  </section>
+</body>
+</html>
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  color: #26382f;
+  background: #f7f5ef;
+  font-family: Arial, sans-serif;
+}
+
+.site-header {
+  display: block;
+  min-height: 82px;
+  padding: 1rem 7vw;
+  background: #fff;
+  border-bottom: 1px solid #e9e6dc;
+}
+
+.logo {
+  float: left;
+  margin-top: .65rem;
+  color: #284b3a;
+  font-size: 1.15rem;
+  font-weight: 800;
+  letter-spacing: .08em;
+  text-decoration: none;
+}
+
+.logo span {
+  color: #839187;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+
+nav {
+  float: left;
+  margin-left: clamp(1.5rem, 7vw, 7rem);
+}
+
+.nav-list { margin: 0; padding: 0; list-style: none; }
+.nav-list li { display: inline-block; }
+
+.nav-list a {
+  display: inline-block;
+  padding: .85rem .8rem;
+  color: #68756d;
+  text-decoration: none;
+}
+
+.nav-list a:hover,
+.nav-list a.active { color: #244b39; }
+
+.nav-list a.active { box-shadow: inset 0 -2px #b27c4f; }
+
+.subscribe {
+  float: right;
+  margin-top: .35rem;
+  padding: .65rem 1rem;
+  border: 1px solid #b27c4f;
+  border-radius: 4px;
+  color: #795234;
+  text-decoration: none;
+}
+
+.site-header::after {
+  display: block;
+  clear: both;
+  content: "";
+}
+
+.content {
+  display: block;
+  clear: both;
+  width: min(760px, 86%);
+  margin: 7rem auto 5rem;
+}
+
+.kicker {
+  color: #a16f44;
+  font-size: .72rem;
+  font-weight: 700;
+  letter-spacing: .14em;
+}
+
+.content h1 {
+  margin: 1.2rem 0;
+  color: #284b3a;
+  font: 500 clamp(3rem, 7vw, 5.5rem)/1.02 Georgia, serif;
+  letter-spacing: -.04em;
+}
+
+.lead { max-width: 480px; color: #69766e; font: 1.2rem/1.6 Georgia, serif; }
+
+.read-link {
+  display: inline-block;
+  margin-top: 1.5rem;
+  padding-bottom: .4rem;
+  border-bottom: 1px solid #b27c4f;
+  color: #284b3a;
+  text-decoration: none;
+}
+
+.read-link span { display: inline; margin-left: .5rem; }
+
+.concepts {
+  width: min(760px, 86%);
+  margin: 0 auto 3rem;
+  padding: 1rem 1.5rem;
+  border-left: 3px solid #b27c4f;
+  background: #eeece4;
+  color: #647068;
+  font-size: .9rem;
+}
+
+.concepts p { margin: .45rem 0; }
+.concepts strong { color: #284b3a; }
+
+@media (max-width: 760px) {
+  .site-header { padding: 1rem 5vw; }
+  .logo { float: none; display: block; margin: 0 0 .5rem; }
+  .nav-list a { padding: .65rem .55rem; }
+  .subscribe { margin-top: .1rem; }
+  .content { margin-top: 4rem; }
+}
