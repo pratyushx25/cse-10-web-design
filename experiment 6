@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Everyday Carry Backpack | Northline</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#">northline<span>.</span></a>
+    <span>Thoughtful gear for everyday journeys</span>
+  </header>
+
+  <main class="product">
+    <section class="gallery" aria-label="Product image">
+      <div class="bag" role="img" aria-label="Illustration of a navy blue backpack">
+        <div class="handle"></div>
+        <div class="strap strap-left"></div>
+        <div class="strap strap-right"></div>
+        <div class="pocket"><span>n.</span></div>
+      </div>
+      <p>Made for the miles between.</p>
+    </section>
+
+    <section class="details">
+      <p class="eyebrow">NORTHLINE / DAILY SERIES</p>
+      <h1>Everyday Carry Backpack</h1>
+      <p class="rating">★★★★★ <span>4.8 · 126 reviews</span></p>
+      <p class="price">₹2,499 <del>₹3,199</del></p>
+
+      <p class="description">
+        A clean, comfortable carry for class, work, and the little detours
+        in between. Built with water-resistant fabric and smart pockets
+        that keep essentials close.
+      </p>
+
+      <ul>
+        <li>20 L capacity with padded laptop sleeve</li>
+        <li>Water-resistant recycled outer fabric</li>
+        <li>Comfort-fit padded shoulder straps</li>
+      </ul>
+
+      <label for="color">Color</label>
+      <select id="color">
+        <option>Midnight navy</option>
+        <option>Forest green</option>
+        <option>Stone gray</option>
+      </select>
+
+      <button type="button">Add to bag</button>
+      <p class="shipping">Free delivery on orders over ₹1,500 · 30-day returns</p>
+    </section>
+  </main>
+</body>
+</html>
