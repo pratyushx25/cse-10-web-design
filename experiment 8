@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Student Profiles | Campus Community</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page">
+    <header class="heading">
+      <p class="eyebrow">CAMPUS COMMUNITY</p>
+      <h1>People make a place.</h1>
+      <p>Meet a few students turning curiosity into community.</p>
+    </header>
+
+    <section class="profiles" aria-label="Student profiles">
+      <article class="card">
+        <div class="avatar avatar-one" role="img" aria-label="Illustrated portrait of Aanya"></div>
+        <p class="year">YEAR 1 · DESIGN</p>
+        <h2>Aanya Rao</h2>
+        <p class="bio">
+          Collects color palettes, book recommendations, and new ways to make ideas visible.
+        </p>
+        <a href="mailto:aanya@example.edu">Say hello <span aria-hidden="true">↗</span></a>
+      </article>
+
+      <article class="card featured">
+        <div class="avatar avatar-two" role="img" aria-label="Illustrated portrait of Rohan"></div>
+        <p class="year">YEAR 2 · COMPUTER SCIENCE</p>
+        <h2>Rohan Mehta</h2>
+        <p class="bio">
+          Building small tools that make campus life simpler, one thoughtful detail at a time.
+        </p>
+        <a href="mailto:rohan@example.edu">Say hello <span aria-hidden="true">↗</span></a>
+      </article>
+
+      <article class="card">
+        <div class="avatar avatar-three" role="img" aria-label="Illustrated portrait of Leena"></div>
+        <p class="year">YEAR 3 · LITERATURE</p>
+        <h2>Leena Das</h2>
+        <p class="bio">
+          Hosts the open mic and believes every good conversation starts with a question.
+        </p>
+        <a href="mailto:leena@example.edu">Say hello <span aria-hidden="true">↗</span></a>
+      </article>
+    </section>
+    * { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  padding: 3.5rem 1.25rem;
+  color: #26344a;
+  background: #f4f6fa;
+  font-family: Arial, sans-serif;
+  line-height: 1.55;
+}
+
+.page { width: min(1060px, 100%); margin: auto; }
+
+.heading { margin-bottom: 2.5rem; text-align: center; }
+
+.eyebrow {
+  color: #7c68a6;
+  font-size: .72rem;
+  font-weight: 800;
+  letter-spacing: .16em;
+}
+
+.heading h1 {
+  margin: .45rem 0;
+  color: #253551;
+  font: 600 clamp(2.2rem, 5vw, 3.5rem)/1.15 Georgia, serif;
+}
+
+.heading > p:last-child { margin: .5rem 0; color: #738096; }
+
+.profiles {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: stretch;
+  gap: 1.25rem;
+}
+
+.card {
+  flex: 1 1 260px;
+  max-width: 330px;
+  padding: 1.5rem;
+  border: 1px solid #e2e7ef;
+  border-radius: 14px;
+  background: #fff;
+  box-shadow: 0 10px 28px #2b41630c;
+}
+
+.card.featured {
+  border-color: #cfc4e5;
+  box-shadow: 0 14px 34px #59467b18;
+  transform: translateY(-8px);
+}
+
+.avatar {
+  position: relative;
+  width: 82px;
+  height: 82px;
+  margin-bottom: 1rem;
+  overflow: hidden;
+  border-radius: 50%;
+  background: #eac9b7;
+}
+
+.avatar::before {
+  position: absolute;
+  top: 16px;
+  left: 25px;
+  width: 33px;
+  height: 36px;
+  border-radius: 48% 48% 44% 44%;
+  background: #8d594a;
+  content: "";
+}
+
+.avatar::after {
+  position: absolute;
+  bottom: -12px;
+  left: 10px;
+  width: 62px;
+  height: 44px;
+  border-radius: 50% 50% 0 0;
+  background: #596f9a;
+  content: "";
+}
+
+.avatar-two { background: #d9e3cb; }
+.avatar-two::before { background: #5b4136; }
+.avatar-two::after { background: #577968; }
+.avatar-three { background: #e9d6a9; }
+.avatar-three::before { background: #392e2a; }
+.avatar-three::after { background: #8b6b9c; }
+
+.year {
+  margin: 0;
+  color: #8572a6;
+  font-size: .7rem;
+  font-weight: 800;
+  letter-spacing: .1em;
+}
+
+.card h2 {
+  margin: .35rem 0;
+  color: #26344a;
+  font: 600 1.5rem Georgia, serif;
+}
+
+.bio { min-height: 4.8em; color: #6e7a8e; font-size: .92rem; }
+
+.card a {
+  display: inline-block;
+  margin-top: .4rem;
+  color: #625187;
+  font-size: .9rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.card a span { margin-left: .25rem; }
+.card a:hover { text-decoration: underline; }
+
+footer {
+  margin-top: 2.5rem;
+  color: #8993a3;
+  text-align: center;
+  font: italic 1rem Georgia, serif;
+}
+
+@media (max-width: 620px) {
+  body { padding-top: 2rem; }
+  .profiles { flex-direction: column; align-items: center; }
+  .card { width: 100%; max-width: 420px; }
+  .card.featured { transform: none; }
+}
+
+    <footer>Different paths. One shared campus.</footer>
+  </main>
+</body>
+</html>
