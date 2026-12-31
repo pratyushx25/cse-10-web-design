@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hotel Room Booking</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 2rem 1rem;
+      font: 16px/1.5 Arial, sans-serif;
+      color: #243047;
+      background: #eef3f8;
+    }
+    main {
+      max-width: 680px;
+      margin: auto;
+      padding: 2rem;
+      background: white;
+      border-radius: 14px;
+      box-shadow: 0 12px 32px #24304718;
+    }
+    h1 { margin-top: 0; color: #174a63; }
+    .intro { color: #5c6878; }
+    form {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem;
+    }
+    label { display: grid; gap: .4rem; font-weight: 700; }
+    input, select, textarea {
+      width: 100%;
+      padding: .7rem;
+      font: inherit;
+      border: 1px solid #c5cfda;
+      border-radius: 7px;
+    }
+    textarea { min-height: 100px; resize: vertical; }
+    .wide { grid-column: 1 / -1; }
+    .buttons { display: flex; gap: .75rem; }
+    button {
+      padding: .75rem 1.1rem;
+      border: 0;
+      border-radius: 7px;
+      font: inherit;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    button[type="submit"] { color: white; background: #17647a; }
+    button[type="reset"] { color: #243047; background: #e5ebf1; }
+    @media (max-width: 540px) {
+      form { grid-template-columns: 1fr; }
+      .wide { grid-column: auto; }
+      main { padding: 1.25rem; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Book your stay</h1>
+    <p class="intro">Tell us a little about your visit and we’ll get your room ready.</p>
+
+    <form action="#" method="get">
+      <label for="guest-name">Full name
+        <input id="guest-name" name="guestName" type="text"
+               autocomplete="name" required>
+      </label>
+
+      <label for="email">Email address
+        <input id="email" name="email" type="email"
+               autocomplete="email" required>
+      </label>
+
+      <label for="check-in">Check-in
+        <input id="check-in" name="checkIn" type="date" required>
+      </label>
+
+      <label for="check-out">Check-out
+        <input id="check-out" name="checkOut" type="date" required>
+      </label>
+
+      <label for="room">Room type
+        <select id="room" name="roomType" required>
+          <option value="">Choose a room</option>
+          <option>Single</option>
+          <option>Double</option>
+          <option>Family suite</option>
+        </select>
+      </label>
+
+      <label for="guests">Number of guests
+        <input id="guests" name="guests" type="number"
+               min="1" max="8" value="1" required>
+      </label>
+
+      <label class="wide" for="requests">Special requests
+        <textarea id="requests" name="requests"
+                  placeholder="Accessibility needs, arrival time, or anything else…"></textarea>
+      </label>
+
+      <div class="buttons wide">
+        <button type="submit">Request booking</button>
+        <button type="reset">Clear form</button>
+      </div>
+    </form>
+  </main>
+</body>
+</html>
