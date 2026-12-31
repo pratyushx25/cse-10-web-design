@@ -1,0 +1,182 @@
+* {
+  box-sizing: border-box;
+}
+
+html {
+  background: #ffffff;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #17385e;
+}
+
+body {
+  margin: 0;
+  padding: 24px 12px;
+}
+
+.timetable-stage {
+  width: min(1180px, 100%);
+  min-height: 448px;
+  margin: 0 auto;
+  padding: 13px 17px 11px;
+  background: #f1f5f9;
+}
+
+.timetable-card {
+  min-height: 424px;
+  overflow: hidden;
+  border: 3px solid #285681;
+  border-radius: 15px;
+  background: #ffffff;
+}
+
+h1 {
+  margin: 0;
+  padding: 11px 20px 12px;
+  border-radius: 11px;
+  background: #10345d;
+  color: #ffffff;
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 32px;
+}
+
+.department {
+  margin: 7px 22px 24px;
+  color: #455f7c;
+  font-size: 13px;
+  line-height: 17px;
+}
+
+.table-scroll {
+  overflow-x: auto;
+  margin: 0 18px;
+}
+
+.timetable {
+  width: 100%;
+  min-width: 1080px;
+  border-collapse: collapse;
+  table-layout: fixed;
+  color: #183b62;
+  font-size: 12px;
+  line-height: 16px;
+  text-align: left;
+}
+
+.timetable .day-col {
+  width: 9%;
+}
+
+.timetable .lecture-col {
+  width: 10.25%;
+}
+
+.timetable .lunch-col {
+  width: 9%;
+}
+
+.timetable th,
+.timetable td {
+  padding: 10px 8px;
+  border: 2px solid #91aecb;
+  overflow-wrap: anywhere;
+}
+
+.timetable thead th {
+  padding: 9px 7px;
+  border-color: #ffffff;
+  background: #1f6bb4;
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 700;
+  text-align: center;
+}
+
+.timetable tbody th {
+  background: #eaf3fb;
+  font-weight: 700;
+  text-align: left;
+}
+
+.timetable tbody tr:nth-child(odd) td {
+  background: #eaf3fb;
+}
+
+.timetable tbody tr:nth-child(even) td {
+  background: #f7fafd;
+}
+
+.timetable .theory {
+  color: #173b63;
+}
+
+.timetable .practical {
+  color: #245f95;
+  font-weight: 600;
+}
+
+.timetable .lunch-cell {
+  background: #dceafa !important;
+  color: #173b63;
+  font-weight: 600;
+  text-align: center;
+}
+
+.timetable tbody tr:hover td {
+  background: #d8eafb;
+}
+
+.timetable tbody tr:hover .lunch-cell {
+  background: #d8eafb !important;
+}
+
+.student-info {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 10px 28px;
+  margin: 20px 20px 26px;
+  color: #455f7c;
+  font-size: 13px;
+}
+
+.student-info strong {
+  color: #17385e;
+}
+
+@media (max-width: 640px) {
+  body {
+    padding: 12px 8px;
+  }
+
+  .timetable-stage {
+    min-height: 0;
+    padding: 10px;
+  }
+
+  .timetable-card {
+    min-height: 0;
+    padding-bottom: 8px;
+  }
+
+  h1 {
+    font-size: 23px;
+    line-height: 29px;
+  }
+
+  .department {
+    margin-left: 18px;
+    margin-right: 18px;
+  }
+
+  .table-scroll {
+    margin-left: 10px;
+    margin-right: 10px;
+  }
+
+  .student-info {
+    justify-content: flex-start;
+    margin-left: 10px;
+    margin-right: 10px;
+  }
+}
