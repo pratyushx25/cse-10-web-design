@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Learning Portal</title>
+    <style>
+        body {
+            font-family: "Times New Roman", Times, serif;
+            margin: 15px;
+            background-color: #ffffff;
+            color: #000000;
+        }
+
+        /* Outer border matching the application window look */
+        .portal-container {
+            border: 2px solid #a0b2d6;
+            background-color: #f7f9fc;
+            padding: 10px;
+            max-width: 700px;
+            margin: auto;
+        }
+
+        /* Main Heading Style */
+        h1 {
+            color: #000080;
+            text-align: center;
+            font-size: 24px;
+            margin-top: 5px;
+            margin-bottom: 15px;
+            text-shadow: 1px 1px 1px #d0d8e8;
+        }
+
+        /* Layout for paragraph and image section */
+        .content-section {
+            display: flex;
+            align-items: flex-start;
+            gap: 15px;
+            margin-bottom: 15px;
+        }
+
+        .image-box {
+            text-align: center;
+        }
+
+        .image-box img {
+            width: 220px;
+            height: auto;
+            border: 1px solid #7f9db9;
+        }
+
+        .image-box figcaption {
+            font-size: 13px;
+            color: #000000;
+            margin-top: 3px;
+        }
+
+        .text-content p {
+            font-size: 15px;
+            line-height: 1.4;
+            margin-top: 0;
+        }
+
+        /* Highlighted text styling matching the image */
+        mark {
+            background-color: #ffff00;
+            color: #000000;
+            padding: 0 2px;
+        }
+
+        /* Audio Section */
+        .audio-section h3 {
+            font-size: 15px;
+            color: #000000;
+            margin-bottom: 5px;
+            margin-top: 10px;
+        }
+
+        audio {
+            width: 100%;
+            height: 35px;
+            margin-bottom: 15px;
+        }
+
+        /* Available Courses Heading */
+        h2 {
+            color: #000080;
+            font-size: 18px;
+            border-bottom: 1px solid #a0b2d6;
+            padding-bottom: 3px;
+            margin-bottom: 5px;
+        }
+
+        /* Table Design */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background-color: #ffffff;
+            margin-top: 5px;
+        }
+
+        th, td {
+            border: 1px solid #7f9db9;
+            padding: 6px 10px;
+            text-align: left;
+            font-size: 14px;
+        }
+
+        th {
+            background-color: #dbe5f1;
+            color: #000000;
+            text-align: center;
+        }
+
+        td {
+            text-align: center;
+        }
+        
+        td:nth-child(2) {
+            text-align: left; /* Align course name to the left */
+        }
+    </style>
+</head>
+<body>
+
+<div class="portal-container">
+    <!-- 1. Main Heading -->
+    <h1>Online Learning Portal</h1>
+
+    <div class="content-section">
+        <!-- 4 & 5. Image with Caption -->
+        <div class="image-box">
+            <figure style="margin: 0;">
+                <img src="learning.jpg" alt="Online Learning Illustration">
+                <figcaption>Figure 1: Online Learning</figcaption>
+            </figure>
+        </div>
+
+        <!-- 2 & 3. Paragraph with Bold, Italic, and Highlighted Text -->
+        <div class="text-content">
+            <p>
+                Welcome to our <strong>online learning portal</strong>. 
+                We provide <em>high-quality courses</em> in 
+                <mark>web development</mark>, programming and data science[span_0](start_span)[span_0](end_span)[span_1](start_span)[span_1](end_span).
+            </p>
+        </div>
+    </div>
+
+    <!-- 6. Audio File with Controls -->
+    <div class="audio-section">
+        <h3>Lecture Audio</h3>
+        <audio controls>
+            <source src="lecture.mp3" type="audio/mpeg">
+            Your browser does not support the audio element.
+        </audio>
+    </div>
+
+    <!-- 7, 8 & 9. Table with Course Details -->
+    <h2>Available Courses</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>Course Code</th>
+                <th>Course Name</th>
+                <th>Duration</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>WT101</td>
+                <td>HTML and CSS</td>
+                <td>6 Weeks</td>
+            </tr>
+            <tr>
+                <td>PR102</td>
+                <td>Programming Fundamentals</td>
+                <td>8 Weeks</td>
+            </tr>
+            <tr>
+                <td>DS103</td>
+                <td>Data Science</td>
+                <td>10 Weeks</td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+
+</body>
+</html>
